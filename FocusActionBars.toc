@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: FocusActionBars
+## Notes: Shows selected action bars only when a focus target exists, and casts spells on focus.
+## Author: AzCii
+## Version: 1.0
+## IconTexture: Interface\Icons\Ability_Hunter_MarkedForDeath
+## SavedVariablesPerCharacter: FocusActionBarsDB
+
+FocusActionBars.lua
