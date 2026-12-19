@@ -3,7 +3,7 @@
 **Version:** 1.0  
 **Author:** AzCii  
 
-Shows selected standard Blizzard action bars only when you have a focus target set, and automatically casts any spell placed on those bars directly at your focus target.
+Shows selected standard Blizzard action bars only when you have a focus target set, and any spell placed on those bars is cast directly at your focus target.
 
 ## Features
 - **Automatic Visibility:** Selected action bars start hidden on login or `/reload`, appear when you set a focus target, and hide again as soon as your focus is cleared or dies.
