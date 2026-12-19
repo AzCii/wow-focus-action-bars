@@ -1,0 +1,5 @@
+package-as: FocusActionBars
+
+ignore:
+  - .github
+  - README.md
