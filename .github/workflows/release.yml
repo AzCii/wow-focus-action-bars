@@ -17,7 +17,8 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Package Addon and Create GitHub Release
+      - name: Package and Release Addon
         uses: BigWigsMods/packager@v2
         env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
           GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
