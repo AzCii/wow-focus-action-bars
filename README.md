@@ -1,7 +1,8 @@
 # FocusActionBars
 
-**Version:** 1.0  
-**Author:** AzCii  
+[![Latest Release](https://img.shields.io/github/v/release/AzCii/wow-focus-action-bars?label=version&color=2ea44f)](https://github.com/AzCii/wow-focus-action-bars/releases/latest)
+[![GitHub Repo](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/AzCii/wow-focus-action-bars)
+[![CurseForge](https://img.shields.io/badge/CurseForge-Available-F16436?logo=curseforge&logoColor=white)](https://www.curseforge.com/wow/addons/focusactionbars)
 
 Shows selected standard Blizzard action bars only when you have a focus target set, and any spell placed on those bars is cast directly at your focus target.
 
@@ -13,7 +14,7 @@ Shows selected standard Blizzard action bars only when you have a focus target s
 
 ## Configuration
 1. Open the Game Menu (`Esc`) and go to **Options > AddOns > FocusActionBars**.
-2. Check the standard action bars (Action Bar 2 through 8) you want to show only with a focus target and cast on focus.
+2. Check the standard action bars (Action Bar 2 through 8) you want to show only with a focus target.
 3. Drag spells directly from your Spellbook onto the enabled bar(s).
 4. Use WoW's built-in **Set Focus** / **Clear Focus** keybinds or unit frame menus as normal.
 
