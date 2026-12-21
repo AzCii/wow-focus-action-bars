@@ -1,7 +1,5 @@
 package-as: FocusActionBars
 
-curse-id: 1885989
-
 ignore:
   - .github
   - README.md
